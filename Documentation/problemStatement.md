@@ -1,18 +1,39 @@
 # What are the advantages and limitations of the Circular Restricted 3 Body Problem (CR3BP)?
-## Advantages
-1. 
-2. 
-3. 
+## Assumptions [1]
+- The mass of the third body (satellite) is negligble compared to that of the major bodies.
+- The primary and secondary bodies move in circular orbits about the center of mass, which lies between two objects.
+## Advantages [2]
+1. Non-dimensional: equations are independent of the two masses, independent of the rate of rotation of the reference frame, and independent of the seperation distance between m1 and m2
+2. Circular restricted: can represent a number of systems such as orbits of Venus, Earth, Jupiter, Saturn, Neptune and Uranus around the sun which all have eccentricities less than 0.06.
+3. Can exhibit complex phenomena such as periodic orbits, invariant manifolds, chaotic and oscillatory motions.
 ## Limitations
-1. 
-2. 
-3. 
+1. Singular perturbation: real orbits have multiple forces affecting the orbit of the third body such as solar radiation pressure, atmospheric drag, N-body, etc. This can cause predicitons from CR3BP to diverge form real-world behavior.
+2. Not all orbits are circular.
 
-# Summary of *Design and Simulation of an Orbit Control Systems (2024)* and Future Work
+# Summary of *Design and Simulation of an Orbit Control Systems (2024)* and Future Work [3]
 ## Summary
+- Motivated by the increase in the number of satellites in LEO.
+- Thesis focuses on the design and analysis of orbit control systems for satellite station-keeping
+- What does this thesis accomplish?
+    - Introduces functional models including models for positioning sensors utilizing Global Navigation Satellite System (GNSS) measurements, orbit determination algorithms, and thruster systems encompassing electric propulsion.
+    - Analyzes the effectivenes of trajectory control algorithms such as Linear Quadratic Regulator (LQR) and Clohessy-Wiltshire (CW) assessing:
+        - Fuel consumption
+        - Manoeuvre accuracy
+        - Frequency of necessary adjustments
+    - Demonstrates potential enhancements in efficiency and sustainability for satellite operations
 ## Future Work
+1. Incorporation of External Perturbations
+2. Adapting and testing the proposed control strategies for satellites in MEO and GEO.
+3. Integrate machine learning to enhance the autonomy of orbit control systems.
+4. Conduct emperical tests of the developed models in real-world satellite missions.
+5. Explore different thruster technologies such as hot gas, cold gas, and ion thrusters in conjuction with the designed controllers to enhance versatility and performance.
 
 # Problem Statement
 ## Context
 ## Gap
 ## Impact
+
+## Sources
+[1] Fundamentals of Astrodynamics and Applications 4th Edition (David Vallado)
+[2] [Circular Restricted Three-Body Problem] (https://orbital-mechanics.space/the-n-body-problem/circular-restricted-three-body-problem/)
+[3] [Design and Simulation of an Orbit Control Systems] (https://elib.dlr.de/205318/)
