@@ -28,13 +28,9 @@
 4. Conduct emperical tests of the developed models in real-world satellite missions.
 5. Explore different thruster technologies such as hot gas, cold gas, and ion thrusters in conjuction with the designed controllers to enhance versatility and performance.
 
-# Problem Statement
-## Context
-In the past decade there has been a significant increase in the number of satellites deployed in an Earth orbit at various altitudes ranging from LEO to GEO. This highlights the relienace on satellite technology in everyday life which depends on the efficiency of spacecraft control systems in a variety of orbital environments.
-## Gap
-Maintaining accurate orbital paths in LEO is a major challenge due to the increase in traffic and environmental perturbations.
-## Impact
-Testing various controllers in a simulated space environment which include environmetal perturbations will help to validate the various controller options available for mission designers to choose from. Testing these controllers at altitudes beyond LEO, which may include MEO and GEO, will also aid in understanding the flexibility of the controllers.
+# Problem Statement Notes
+## Motivation
+- Reading *Design and Simulation of an Orbit Control Systems (2024)* I took inspiration by the way the author tested different control algorithms for spacecraft rendezvous and stationkeeping 
 
 # Problem Statement
 ## Context
@@ -47,5 +43,7 @@ Investigate the combined effects of navigation uncertainty and environmental per
 
 ## Sources
 [1] Fundamentals of Astrodynamics and Applications 4th Edition (David Vallado)
+
 [2] [Circular Restricted Three-Body Problem] (https://orbital-mechanics.space/the-n-body-problem/circular-restricted-three-body-problem/)
+
 [3] [Design and Simulation of an Orbit Control Systems] (https://elib.dlr.de/205318/)
