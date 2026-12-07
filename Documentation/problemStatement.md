@@ -30,8 +30,11 @@
 
 # Problem Statement
 ## Context
+In the past decade there has been a significant increase in the number of satellites deployed in an Earth orbit at various altitudes ranging from LEO to GEO. This highlights the relienace on satellite technology in everyday life which depends on the efficiency of spacecraft control systems in a variety of orbital environments.
 ## Gap
+Maintaining accurate orbital paths in LEO is a major challenge due to the increase in traffic and environmental perturbations.
 ## Impact
+Testing various controllers in a simulated space environment which include environmetal perturbations will help to validate the various controller options available for mission designers to choose from. Testing these controllers at altitudes beyond LEO, which may include MEO and GEO, will also aid in understanding the flexibility of the controllers.
 
 ## Sources
 [1] Fundamentals of Astrodynamics and Applications 4th Edition (David Vallado)
