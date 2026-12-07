@@ -31,19 +31,53 @@
 # Problem Statement Notes
 ## Motivation
 - Reading *Design and Simulation of an Orbit Control Systems (2024)* I took inspiration by the way the author tested different control algorithms for spacecraft rendezvous and stationkeeping 
+- I noticed that the author set up a simulation that models the orbit dynamics, GNSS sensor readings, thrusters, and LQR and CW control agorithms which is what I enjoy doing
+- The author analyzes the controller performance by varying the transfer time and LQR controller weights to see how these affect fuel consumption and number of burns
+ ## Gaps
+- The author does not include any environmental perturbations like SRP, drag, J2, etc. and also only tests the algorithms in LEO.
+- The author also uses a GNSS model which is used for LEO, but spacecraft in lunar orbits use the Deep Space Network (DSN) as the standard.
+## What I can contribute
+- I want to analyze how the performance of controllers such as LQR, CW, and more, are afffected by environmental perturbations and GNSS vs. DSN position/velocity data. 
+- I want to analyze which are more flexible in a variety of environments and conduct tests to analyze number of burns, fuel consumed and position accuracy.
+
+# Notes
+## Sequential Linearization Station Keeping with Optical Navigation for NRHO [4]
+- Summary
+    - Station-keeping approaches that rely on an autonomous navigation system that doesn't require Earth communication are important
+    - Paper presents a targeting approach for NRHO station keeping based on sequential linearization and evaluates performance with a state estimator that receives position meausrements from horizon-based optical navigation
+- Results
+    - The proposed approach is able to deliver an annual station-keeping cost close to 1.14 m s^-1 and it is robus to measurement uncertainty of about 10 km
+## GPS Based Autonomous Navigation Study for the Lunar Gateway [5]
+- Summary
+    - The paper describes and predicts the performance of a conceptual autonomous GPS-based navigation system for NASA's planned Lunar Gateway (Cancelled)
+- Results
+    - GPS can provide an autonomous, realtime navigation capability with comparable, or superior, peformance to a ground-based Deep Space Network 
+## Near Rectilinear Halo Orbit Determination with Simulated DSN Observations [6]
+- Summary
+    - This paper contributes to a fuller understanding of the operational requirements for NRHO navigation by simulating DSN ground stations to model orbit determination accuracy.
+    - Orbit maintainence maneuvers are performed using short-horizon and long-horizon stationkeeping targeting
+- Results
+    - Answers questions related to requirements for tracking cadence, tracking measurement noise, and tracking pass phasing
 
 # Problem Statement
 ## Context
 Spacecraft operating in cislunar space require station-keeping maneuvers to compensate for deviations from their intended trajectories. The accuracy and efficiency of these maneuvers depend on the spacecraft's ability to estimate its current position and velocity, predict its orbital motion, and determine appropriate trajectory corrections.
 ## Gap
-Cislunar navigation may utilize Earth-based radiometric tracking through the Deep Space Network (DSN), Global Navigation Satellite System (GNSS) signals, or a combination of these navigation sources. However, noise, navigation availability, and uncertainties in the spacecraft's dynamical model can introduce errors into the estimated spacecraft state and predicted trajectory. These errors may propagate into the guidance and control system, potentially increasing maneuver frequency and propellant consumption.
+Cislunar navigation may utilize Earth-based radiometric tracking through the Deep Space Network (DSN), Global Navigation Satellite System (GNSS) signals, or a combination of these navigation sources. However, noise, navigation availability, and environmental perturbations can introduce errors into the estimated spacecraft state and predicted trajectory. These errors may propagate into the guidance and control system, potentially increasing maneuver frequency and propellant consumption.
 ## Impact
-Investigate the combined effects of navigation uncertainty and environmental perturbations on autonomous spacecraft station-keeping performance in an Earth-Moon orbit. A simulation will be developed to model the spacecraft's orbital dynamics, navigation measurements, state estimation, and corrective maneuvers. Different navigation configurations and levels of dynamical-model fidelity will be evaluated through comparative and Monte Carlo simulations.
+Investigate the combined effects of navigation uncertainty and environmental perturbations on autonomous spacecraft station-keeping performance in an Earth-Moon system. A simulation will be developed to model the spacecraft's orbital dynamics, navigation measurements, state estimation, and corrective maneuvers. Different navigation configurations and levels of dynamical-model fidelity will be evaluated through comparative and Monte Carlo simulations.
 
+--------------------------------------------------------------------------------------------
 
 ## Sources
 [1] Fundamentals of Astrodynamics and Applications 4th Edition (David Vallado)
 
-[2] [Circular Restricted Three-Body Problem] (https://orbital-mechanics.space/the-n-body-problem/circular-restricted-three-body-problem/)
+[2] Circular Restricted Three-Body Problem (https://orbital-mechanics.space/the-n-body-problem/circular-restricted-three-body-problem/)
 
-[3] [Design and Simulation of an Orbit Control Systems] (https://elib.dlr.de/205318/)
+[3] Design and Simulation of an Orbit Control Systems (https://elib.dlr.de/205318/)
+
+[4] Sequential linearization-based station keeping with optical navigation for NRHO (https://www.merl.com/publications/docs/TR2022-114.pdf?utm_source=chatgpt.com#page=3)
+
+[5] GPS Based Autonomous Navigation Study for the Lunar Gateway (https://www.nasa.gov/wp-content/uploads/2025/08/gps-based-autonomous-navigation-study-for-the-lunar-gateway-1.pdf?emrc=69943a66e3b11&utm_source=chatgpt.com#page=2)
+
+[6] Near Rectilinear Halo Orbit Determination with Simulated DSN Observations (https://ntrs.nasa.gov/citations/20200011550?utm_source=chatgpt.com)
