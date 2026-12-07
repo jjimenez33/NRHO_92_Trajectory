@@ -36,6 +36,15 @@ Maintaining accurate orbital paths in LEO is a major challenge due to the increa
 ## Impact
 Testing various controllers in a simulated space environment which include environmetal perturbations will help to validate the various controller options available for mission designers to choose from. Testing these controllers at altitudes beyond LEO, which may include MEO and GEO, will also aid in understanding the flexibility of the controllers.
 
+# Problem Statement
+## Context
+Spacecraft operating in cislunar space require station-keeping maneuvers to compensate for deviations from their intended trajectories. The accuracy and efficiency of these maneuvers depend on the spacecraft's ability to estimate its current position and velocity, predict its orbital motion, and determine appropriate trajectory corrections.
+## Gap
+Cislunar navigation may utilize Earth-based radiometric tracking through the Deep Space Network (DSN), Global Navigation Satellite System (GNSS) signals, or a combination of these navigation sources. However, noise, navigation availability, and uncertainties in the spacecraft's dynamical model can introduce errors into the estimated spacecraft state and predicted trajectory. These errors may propagate into the guidance and control system, potentially increasing maneuver frequency and propellant consumption.
+## Impact
+Investigate the combined effects of navigation uncertainty and environmental perturbations on autonomous spacecraft station-keeping performance in an Earth-Moon orbit. A simulation will be developed to model the spacecraft's orbital dynamics, navigation measurements, state estimation, and corrective maneuvers. Different navigation configurations and levels of dynamical-model fidelity will be evaluated through comparative and Monte Carlo simulations.
+
+
 ## Sources
 [1] Fundamentals of Astrodynamics and Applications 4th Edition (David Vallado)
 [2] [Circular Restricted Three-Body Problem] (https://orbital-mechanics.space/the-n-body-problem/circular-restricted-three-body-problem/)
